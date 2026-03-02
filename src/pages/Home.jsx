@@ -273,8 +273,11 @@ export default function Home() {
             </button>
           </div>
         ) : (
-          <p className="text-gray-500 text-lg">
-            Upload an image to start editing
+          <p className="text-gray-600 text-lg text-center max-w-md leading-relaxed">
+            Hi, this is Abir. I just wanted to feel, even for a second, like I
+            had a vintage camera in my hands. That’s it.
+            <br />
+            Upload a photo and enjoy the moment.
           </p>
         )}
       </div>
